@@ -133,7 +133,4 @@ database/resume_analyzer.db
 static/images/*
 !static/images/.gitkeep
 node_modules
-.env
-.env.*
-.env.local
-.env.production
+config.bat
